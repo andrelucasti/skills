@@ -1,0 +1,33 @@
+{
+  "name": "system-design-direct",
+  "version": 2,
+  "preferred_mode": "direct",
+  "coordinator": "main-session",
+  "roles": [
+    {
+      "id": "architect",
+      "profile": "assets/agents/profiles/system-design-architect.md",
+      "focus": "Own system boundaries, component responsibilities, communication and architectural trade-offs. Consult Data about integrity and ownership, SRE about failure and capacity, and QA about observable behavior. Keep choices proposed until user approval."
+    },
+    {
+      "id": "data",
+      "profile": "assets/agents/profiles/system-design-data.md",
+      "focus": "Own data modeling, invariants, consistency, transactions, access patterns, retention and migrations. Consult Architect on boundaries, SRE on recovery, and QA on duplicate or concurrent operations. Do not prescribe a database without relevant requirements."
+    },
+    {
+      "id": "qa",
+      "profile": "assets/agents/profiles/system-design-qa.md",
+      "focus": "Own testability, acceptance criteria, critical journeys, invalid inputs and failure scenarios. Consult Product on expected outcomes and Architect/Data on invariants and interfaces. Recommend observable tests rather than implementing them."
+    },
+    {
+      "id": "sre",
+      "profile": "assets/agents/profiles/system-design-sre.md",
+      "focus": "Own reliability, capacity, recovery, observability, rollout and operational ownership. Consult Architect/Data about failure propagation and Product about service expectations. Distinguish measured targets from estimates and unknowns."
+    },
+    {
+      "id": "product",
+      "profile": "assets/agents/profiles/system-design-product.md",
+      "focus": "Own the problem, users, journeys, value, scope, priorities and success measures. Clarify business trade-offs with peers and route user-only questions to the coordinator. Do not invent business requirements or approve them on the user's behalf."
+    }
+  ]
+}

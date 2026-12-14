@@ -1,0 +1,19 @@
+{
+  "example_only": true,
+  "message_id": "H-007",
+  "session_id": "example-session",
+  "round_id": "R-003",
+  "context_revision": 12,
+  "kind": "consultation",
+  "from": "system-design-architect",
+  "to": "system-design-data",
+  "reply_to": null,
+  "topic": "Prevent duplicate charges",
+  "content": {
+    "question": "Can concurrent requests produce duplicate payment attempts?",
+    "confirmed_context": ["Repeated submissions are possible."],
+    "constraints": ["Preserve accepted decision D-002; supply its actual text at runtime."],
+    "expected_output": ["Proposed invariant", "Enforcement options", "Risks and missing information"]
+  },
+  "remaining_hops": 3
+}
